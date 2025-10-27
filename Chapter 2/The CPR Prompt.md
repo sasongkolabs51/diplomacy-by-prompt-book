@@ -1,0 +1,4 @@
+- Scenario: Pushing back on an unreasonable deadline from an internal colleague.  
+
+- Full CPR Prompt:
+The context is that a colleague in the design department has asked for my team’s feedback on a 50-page document with a 24-hour turnaround, which is impossible without sacrificing quality. We have a strong working relationship, and I want to preserve that trust. Adopt the persona of a collaborative but overwhelmed team member who needs to set a realistic boundary. Do not sound accusatory or frustrated. The desired result is that the colleague agrees to a more reasonable 72-hour deadline and understands this is about maintaining quality—not a lack of willingness to help.
